@@ -40,7 +40,7 @@
 pkg install php git -y
 
 # [2] Repository ကို Clone လုပ်ပါ (URL အပြည့်အစုံ ဖြစ်ပါစေ)
-git clone https://github.com/tar-coder/tar-glass.tools.git
+git clone https://github.com/tar-coder/tar-glass-tools.git
 cd tar-glass-tools
 
 # [3] Local Cyber Server ကို စတင်ဖွင့်လှစ်ပါ
