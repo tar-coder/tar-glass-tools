@@ -52,4 +52,5 @@ php -S 127.0.0.1:8080
 ---
 
 ### 📸 `INTERFACE PREVIEW` (မြင်ကွင်းနမူနာ)
+<img width="1080" height="2340" alt="Screenshot_2026-12-04-13-23-31-653_com android chrome" src="https://github.com/user-attachments/assets/1594ccaf-cfe4-4e9e-8180-ca683079bfd7" />
 
